@@ -1,7 +1,7 @@
 Package: ICCDesign
 Title: Intraclass Correlation Coefficient (ICC) Design, Calculation and
         Interactive 'shiny' Toolkit
-Version: 0.1.0
+Version: 0.1.1
 Authors@R: c(
     person("Ziyu", "Liu", 
            email = "1755454769@qq.com",
@@ -35,11 +35,11 @@ BugReports: https://github.com/KlariZhang/ICCDesign/issues
 Config/roxygen2/version: 8.0.0
 RoxygenNote: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-05-20 14:44:14 UTC; Lenovo
+Packaged: 2026-06-02 10:25:35 UTC; Lenovo
 Author: Ziyu Liu [aut, cre],
   Ruilin Ma [aut],
   Chenge Gao [aut],
   Yundan Zhang [aut]
 Maintainer: Ziyu Liu <1755454769@qq.com>
 Repository: CRAN
-Date/Publication: 2026-05-27 19:50:21 UTC
+Date/Publication: 2026-06-02 11:00:13 UTC

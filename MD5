@@ -1,12 +1,13 @@
-495791d69da7e7be50506c2f3917ba60 *DESCRIPTION
+5ef90884a3e45fbd90e3de8dedd45471 *DESCRIPTION
 dfe04f57a579f9bbc407613e6b3b8703 *NAMESPACE
+fbd5e78b42ce3388459e14c32d9a0109 *NEWS.md
 7a0fa26b25810307b91570398c211cbe *R/core-icc.R
 f72dd421d07a8fd9a936b3481dde63fb *R/data.R
 9097a3dbcafcf8bdabed936755e486a0 *R/main-interface.R
 bc488d6169d5a81e2059a3024d775119 *R/package.R
 844cdbecb44647bbf9b4da35426c5f1e *R/sample_size_calculate.R
 f50473083feac8ee319c2b2df2e74483 *R/shiny-app.R
-9b77316f6e0c3fb8349d275f99596dd7 *R/utils-calc.R
+62b63d1d1b49d66a3c38e1bdac8d20fa *R/utils-calc.R
 92614a09dd9fe08eb155265a51469510 *R/utils-data.R
 f5040ae0f112fd4e3ce6b26f3a286039 *README.md
 9c954d4b74efc0f48f3bdb40c43ad4e5 *data/icc_data.rda
